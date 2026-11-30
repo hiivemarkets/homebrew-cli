@@ -5,7 +5,7 @@ cask "hiive" do
   name "hiive"
   desc "A command line interface for everything Clarity related."
   homepage ""
-  version "1.26.3"
+  version "1.27.0"
 
   livecheck do
     skip "Auto-generated on release."
@@ -20,22 +20,22 @@ cask "hiive" do
   on_macos do
     on_intel do
       url "https://homebrew.hiive.network/cli/v#{version}/ccli_#{version}_darwin_amd64.tar.gz"
-      sha256 "56352ff0fd8c3d24045fea91923d757f6b177fe4dfbcb84f64ac4b52a50b9c6f"
+      sha256 "cdb84d71ce091b99d52eda99822e8aa2478fef56402258a3793729059ae9b4e1"
     end
     on_arm do
       url "https://homebrew.hiive.network/cli/v#{version}/ccli_#{version}_darwin_arm64.tar.gz"
-      sha256 "c4d5ea6a60edc506c4994370c03167e3b006d0a707cff5b091ac14b7a8f450bf"
+      sha256 "5195b62f92cec14511f59666b804e9e5302e6d8c15aa0bd5bfbfc60320df7e8a"
     end
   end
 
   on_linux do
     on_intel do
       url "https://homebrew.hiive.network/cli/v#{version}/ccli_#{version}_linux_amd64.tar.gz"
-      sha256 "cfd46c2ea83190f21c2d2b6982739fa805ee9d61fe0db407c713ce030205730e"
+      sha256 "588b8a55adbc9848eb3a969dbe403303d512142aef323a38bb127295928767db"
     end
     on_arm do
       url "https://homebrew.hiive.network/cli/v#{version}/ccli_#{version}_linux_arm64.tar.gz"
-      sha256 "d6bc6b9c4bfd0612f82c1ab6f9f0e2f1ca974109d7f77ed308a65734d860bd83"
+      sha256 "60ec22cf64b6a270b1ce51b2438447eed6d6687153c258292056480b62c18155"
     end
   end
 
